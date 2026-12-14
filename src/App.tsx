@@ -9,9 +9,9 @@ import {Footer} from "./layout/Footer.tsx";
 function App() {
 
   return (
-    <div className={"flex flex-col w-screen bg-[#F3F3F3] min-h-screen gap-24"}>
-      <Header />
-      <Landing />
+    <div className={"app-background flex flex-col min-h-screen gap-24"}>
+        <Header />
+        <Landing />
       <WhoIam />
       <Experiences />
       <Footer />

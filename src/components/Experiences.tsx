@@ -1,12 +1,12 @@
 export const Experiences = () => {
     return (
         <section id="experiences" className={"px-16 flex flex-col gap-8"}>
-            <h4 className={"text-black/75 "}>Expériences</h4>
+            <h4 className={"text-secondary/75 "}>Expériences</h4>
             <div className={"flex flex-col w-full"}>
                 <h2 className={"font-bold text-[40px]"}>3 années d’expériences.</h2>
-                <p className={"text-[#111111]"}>Développeur Full-stack confirmé sur des environnements de production importants.</p>
+                <p className={"text-secondary"}>Développeur Full-stack confirmé sur des environnements de production importants.</p>
             </div>
-            <div className={"flex flex-col gap-8  border-l-2 border-black/25"}>
+            <div className={"flex flex-col gap-8  border-l-2 border-secondary/25"}>
 
                 {/** Safesanté **/}
                 <div className={"flex flex-col pl-4"}>
@@ -115,7 +115,7 @@ export const Experiences = () => {
                     <div className={"relative flex justify-between items-center"}>
                         <h1 className={"text-2xl font-bold"}>Apprenti Ingénieur Informatique</h1>
                         <p className={"text-end font-extralight"}>Août 2021 - Janvier 2023</p>
-                        <div className={"absolute -left-[25px] top-2 w-4 h-4 bg-[#CFCFCF] rounded-full"}></div>
+                        <div className={"absolute -left-6.25 top-2 w-4 h-4 bg-[#CFCFCF] rounded-full"}></div>
                     </div>
                     <div className={"flex gap-2 items-center"}>
                         <p className={"text-[#FFB23E] font-bold"}>NTI Solutions</p>

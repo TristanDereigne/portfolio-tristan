@@ -1,7 +1,17 @@
-import {Braces, ChevronDown, Moon} from "lucide-react";
-import {ReactSVG} from "react-svg";
+import {useState} from "react";
+import {Braces, Moon} from "lucide-react";
 
 export const Header = () => {
+
+    const [isDark, setIsDark] = useState(() => document.body.classList.contains("darkmode"));
+
+    const toggleTheme = () => {
+        const next = !isDark;
+        document.body.classList.toggle("darkmode", next);
+        localStorage.setItem("theme", next ? "dark" : "light");
+        setIsDark(next);
+    };
+
     return (
         <header className={"px-16 pt-16 flex w-full justify-between items-center"}>
             <div className={"flex items-center justify-start gap-12"}>
@@ -17,10 +27,13 @@ export const Header = () => {
             </div>
             <div className={"flex items-center justify-end gap-2"}>
                 <div className={"flex items-center gap-0.5"}>
-                    <ReactSVG src={"fr_flag.svg"}/>
+                    {/*<ReactSVG src={"fr_flag.svg"}/>
                     <ChevronDown strokeWidth={1} />
+                    */}
                 </div>
-                <Moon width={32} height={32} strokeWidth={1} />
+                <button onClick={toggleTheme} className={"cursor-pointer"} aria-label={"Changer de thème"}>
+                    <Moon width={32} height={32} strokeWidth={1} fill={isDark ? "currentColor" : "none"} />
+                </button>
             </div>
         </header>
     )

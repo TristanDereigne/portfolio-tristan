@@ -11,12 +11,43 @@
   -moz-osx-font-smoothing: grayscale;
   margin: 0;
   padding: 0;
+  --base-primary-color: #F3F3F3;
+  --base-secondary-color: #111111;
 }
 
-li {
-  list-style-type: circle;
+.darkmode {
+  --base-primary-color: #111111;
+  --base-secondary-color: #F3F3F3;
+}
+
+@theme inline {
+  --color-primary: var(--base-primary-color);
+  --color-secondary: var(--base-secondary-color);
+}
+
+@layer base {
+  body {
+    background-color: var(--base-primary-color);
+    color: var(--base-secondary-color);
+  }
+
+  p {
+    color: var(--base-secondary-color)
+  }
+
+  li {
+    list-style-type: circle;
+  }
 }
 
 .test {
   border: 1px solid red;
+}
+
+.app-background {
+  background-color: var(--base-primary-color);
+}
+
+.landing-contact-me{
+  color: var(--base-primary-color)
 }
