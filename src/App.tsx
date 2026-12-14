@@ -8,15 +8,15 @@ import {Footer} from "./layout/Footer.tsx";
 
 function App() {
 
-  return (
-    <div className={"app-background flex flex-col min-h-screen gap-24"}>
-        <Header />
-        <Landing />
-      <WhoIam />
-      <Experiences />
-      <Footer />
-    </div>
-  )
+    return (
+        <div className={"app-background flex flex-col min-h-screen gap-16 xl:gap-24"}>
+            <Header />
+            <Landing />
+            <WhoIam />
+            <Experiences />
+            <Footer />
+        </div>
+    )
 }
 
 export default App

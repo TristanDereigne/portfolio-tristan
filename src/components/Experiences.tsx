@@ -1,21 +1,21 @@
 export const Experiences = () => {
     return (
-        <section id="experiences" className={"px-16 flex flex-col gap-8"}>
+        <section id="experiences" className={"px-4 xl:px-16 flex flex-col gap-8"}>
             <h4 className={"text-secondary/75 "}>Expériences</h4>
             <div className={"flex flex-col w-full"}>
-                <h2 className={"font-bold text-[40px]"}>3 années d’expériences.</h2>
+                <h2 className={"font-bold text-[24px] xl:text-[40px]"}>3 années d’expérience.</h2>
                 <p className={"text-secondary"}>Développeur Full-stack confirmé sur des environnements de production importants.</p>
             </div>
             <div className={"flex flex-col gap-8  border-l-2 border-secondary/25"}>
 
                 {/** Safesanté **/}
                 <div className={"flex flex-col pl-4"}>
-                    <div className={"relative flex justify-between items-center"}>
+                    <div className={"relative flex flex-col xl:flex-row xl:justify-between xl:items-center"}>
                         <h1 className={"text-2xl font-bold"}>Développeur Full-Stack (Angular/Java)</h1>
-                        <p className={"text-end font-extralight"}>Juillet 2025 - Aujourd'hui</p>
-                        <div className={"absolute -left-[25px] top-2 w-4 h-4 bg-[#FFB23E] rounded-full"}></div>
+                        <p className={"xl:text-end font-extralight"}>Juillet 2025 - Aujourd'hui</p>
+                        <div className={"absolute -left-6.25 top-2 w-4 h-4 bg-[#FFB23E] rounded-full"}></div>
                     </div>
-                    <div className={"flex gap-2 items-center"}>
+                    <div className={"flex flex-wrap gap-2 items-center"}>
                         <p className={"text-[#FFB23E] font-bold"}>Safesanté</p>
                         <p>Temps plein - </p>
                         <p>Saint-Maur-des-Fossés, France</p>
@@ -38,12 +38,12 @@ export const Experiences = () => {
 
                 {/** Yaago **/}
                 <div className={"flex flex-col pl-4"}>
-                    <div className={"relative flex justify-between items-center"}>
+                    <div className={"relative flex flex-col xl:flex-row xl:justify-between xl:items-center"}>
                         <h1 className={"text-2xl font-bold"}>Développeur Full-Stack (React Native/Java)</h1>
-                        <p className={"text-end font-extralight"}>Décembre 2024 - Juin 2025</p>
-                        <div className={"absolute -left-[25px] top-2 w-4 h-4 bg-[#CFCFCF] rounded-full"}></div>
+                        <p className={"xl:text-end font-extralight"}>Décembre 2024 - Juin 2025</p>
+                        <div className={"absolute -left-6.25 top-2 w-4 h-4 bg-[#CFCFCF] rounded-full"}></div>
                     </div>
-                    <div className={"flex gap-2 items-center"}>
+                    <div className={"flex flex-wrap gap-2 items-center"}>
                         <p className={"text-[#FFB23E] font-bold"}>Yaago</p>
                         <p>Temps plein - </p>
                         <p>Paris, France</p>
@@ -62,12 +62,12 @@ export const Experiences = () => {
 
                 {/** Panjea Travel **/}
                 <div className={"flex flex-col pl-4"}>
-                    <div className={"relative flex justify-between items-center"}>
+                    <div className={"relative flex flex-col xl:flex-row xl:justify-between xl:items-center"}>
                         <h1 className={"text-2xl font-bold"}>Freelance Développeur Full-Stack (SolidJS/NestJS)</h1>
-                        <p className={"text-end font-extralight"}>Septembre 2025 - Aujourd'hui</p>
+                        <p className={"xl:text-end font-extralight"}>Septembre 2025 - Aujourd'hui</p>
                         <div className={"absolute -left-[25px] top-2 w-4 h-4 bg-[#CFCFCF] rounded-full"}></div>
                     </div>
-                    <div className={"flex gap-2 items-center"}>
+                    <div className={"flex flex-wrap gap-2 items-center"}>
                         <p className={"text-[#FFB23E] font-bold"}>Panjea Travel</p>
                         <p>Freelance</p>
                     </div>
@@ -86,14 +86,14 @@ export const Experiences = () => {
 
                 {/** ETAS **/}
                 <div className={"flex flex-col pl-4"}>
-                    <div className={"relative flex justify-between items-center"}>
+                    <div className={"relative flex flex-col xl:flex-row xl:justify-between xl:items-center"}>
                         <h1 className={"text-2xl font-bold"}>Apprenti Ingénieur Systèmes Embarqués</h1>
-                        <p className={"text-end font-extralight"}>Septembre 2023 - Mai 2024</p>
-                        <div className={"absolute -left-[25px] top-2 w-4 h-4 bg-[#CFCFCF] rounded-full"}></div>
+                        <p className={"xl:text-end font-extralight"}>Septembre 2023 - Mai 2024</p>
+                        <div className={"absolute -left-6.25 top-2 w-4 h-4 bg-[#CFCFCF] rounded-full"}></div>
                     </div>
-                    <div className={"flex gap-2 items-center"}>
+                    <div className={"flex flex-wrap gap-2 items-center"}>
                         <p className={"text-[#FFB23E] font-bold"}>ETAS</p>
-                        <p>Tems plein - </p>
+                        <p>Temps plein - </p>
                         <p>Saint-Ouen</p>
                     </div>
                     <div className={"w-full pt-2"}>
@@ -112,12 +112,12 @@ export const Experiences = () => {
 
                 {/** NTI Solutions **/}
                 <div className={"flex flex-col pl-4"}>
-                    <div className={"relative flex justify-between items-center"}>
+                    <div className={"relative flex flex-col xl:flex-row xl:justify-between xl:items-center"}>
                         <h1 className={"text-2xl font-bold"}>Apprenti Ingénieur Informatique</h1>
-                        <p className={"text-end font-extralight"}>Août 2021 - Janvier 2023</p>
+                        <p className={"xl:text-end font-extralight"}>Août 2021 - Janvier 2023</p>
                         <div className={"absolute -left-6.25 top-2 w-4 h-4 bg-[#CFCFCF] rounded-full"}></div>
                     </div>
-                    <div className={"flex gap-2 items-center"}>
+                    <div className={"flex flex-wrap gap-2 items-center"}>
                         <p className={"text-[#FFB23E] font-bold"}>NTI Solutions</p>
                         <p>Temps plein - </p>
                         <p>Beauvais</p>
