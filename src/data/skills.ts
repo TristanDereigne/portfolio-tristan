@@ -27,8 +27,8 @@ export const skillGroups: SkillGroup[] = [
     },
     {
         title: "Tests & Qualité",
-        main: ["TDD", "JUnit", "Jest"],
-        others: "Mockito, AssertJ, tests de bout en bout avec Cypress et Playwright",
+        main: ["TDD", "JUnit", "SonarQube"],
+        others: "Jest, Mockito, AssertJ, tests de bout en bout avec Cypress et Playwright",
     },
     {
         title: "Automatisation & IA",

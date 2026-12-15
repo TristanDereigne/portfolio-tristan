@@ -21,8 +21,7 @@ export const experiences: Experience[] = [
             "Optimisation de requêtes PostgreSQL : de 40 secondes à 200 ms",
             "Responsable de mes déploiements en production : pipelines CI/CD, plateforme de documentation interne",
         ],
-        stack: ["Java", "Spring Boot", "AWS", "Angular", "Kotlin", "React Native", "PostgreSQL", "Selenium", "Python"],
-    },
+        stack: ["Java", "Spring Boot", "AWS", "Angular", "Kotlin", "React Native", "PostgreSQL", "Selenium", "Python", "SonarQube"],    },
     {
         title: "Développeur Full-Stack (React Native/Java)",
         company: "Yaago",
