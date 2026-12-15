@@ -11,18 +11,59 @@
   -moz-osx-font-smoothing: grayscale;
   margin: 0;
   padding: 0;
+  scroll-behavior: smooth;
   --base-primary-color: #F3F3F3;
   --base-secondary-color: #111111;
+  --base-accent-color: #B86E00;
+  --base-accent-inverse-color: #FFB23E;
 }
 
 .darkmode {
   --base-primary-color: #111111;
   --base-secondary-color: #F3F3F3;
+  --base-accent-color: #FFB23E;
+  --base-accent-inverse-color: #B86E00;
 }
 
 @theme inline {
   --color-primary: var(--base-primary-color);
   --color-secondary: var(--base-secondary-color);
+  --color-accent: var(--base-accent-color);
+  --color-accent-inverse: var(--base-accent-inverse-color);
+  --color-brand: #FFB23E;
+  --animate-fade-up: fade-up 0.6s ease-out both;
+  --animate-pixel-fall: pixel-fall 0.7s steps(8) both;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes pixel-fall {
+    0% {
+      opacity: 0.6;
+      transform: translate(0, 0);
+    }
+    25% {
+      transform: translate(1px, 7px);
+    }
+    50% {
+      transform: translate(-1px, 14px);
+    }
+    75% {
+      transform: translate(1px, 21px);
+    }
+    100% {
+      opacity: 0;
+      transform: translate(0, 28px);
+    }
+  }
 }
 
 @layer base {
